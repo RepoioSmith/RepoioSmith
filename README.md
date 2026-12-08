@@ -1,8 +1,12 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Marco%20Le%C3%B3n&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20%26%20Backend&descSize=18&descAlignY=60" alt="Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Marco%20Leon&fontSize=52&fontColor=ffffff&desc=Software%20Developer&descSize=18" alt="Banner" width="100%" />
+ 
+<br>
  
 <img src="https://github.com/user-attachments/assets/780c564c-715b-4002-8cef-4c6f6cfc9e66" width="130" alt="Marco León" />
+ 
+<br>
  
 <a href="https://github.com/RepoioSmith">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi!+I'm+Marco+%F0%9F%91%8B;IT+%26+Digital+Business+Engineering+Student;I+like+automating+things+and+working+with+data;Backend+%7C+SQL+%7C+Python" alt="Typing SVG" />
@@ -26,11 +30,10 @@
  
 ## 👨‍💻 About me
  
-IT and Digital Business Engineering student at Universidad Anáhuac Mayab with a technical, data-oriented profile. I enjoy designing databases and APIs, and automating repetitive processes so teams can save time.
+Software engineer, focused on LLM-powered automation and backend development. I work with Python and TypeScript, REST APIs, webhooks, PostgreSQL and Docker, and I like building systems whose output can be validated instead of just trusted.
  
-- 🔭 **Working on:** a mobile app, and the data model and API of an internal platform.
-- 🌱 **Learning:** React Native, and improving my German 🇩🇪.
-- ⚡ **Interested in:** Python, backend development, and workflow automation with n8n and webhooks.
+- 🔭 **Working on:** LLM-powered automation and backend APIs, from database schema to endpoint.
+- ⚡ **Interested in:** AI engineering, backend development, and building reliable pipelines around language models.
 - 📍 **Based in:** Mérida, Yucatán, Mexico.
  
 <br>
